@@ -17,7 +17,7 @@ function RightDrawer () {
       }}
     >
       <div className='bg-[#f2f2f2] h-full rounded-xl  flex gap-3'>
-        <Box className='bg-white w-72 h-44 rounded-xl m-23   '>
+        <Box className='bg-white w-72 h-44 rounded-xl m-23  '>
           <DemoChart />
         </Box>
 
